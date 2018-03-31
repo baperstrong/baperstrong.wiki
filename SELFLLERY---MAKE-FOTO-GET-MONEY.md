@@ -94,6 +94,15 @@ SELFLLERY users get access to the SELFLLERY marketplace where they can purchase 
 
 SELFLLERY provides a multipurpose stock photo to upload and sell digital photos. Payments in the stock gallery are made with YOU tokens. All stock gallery users are required to complete verification.
 
+Can be seen growth data Digital Market Photography as follows:
+
+With the increasing number of smartphone users in the world, and the increasingly sophisticated smartphone growth from year to year and make the popularity of smartphones soaring growth with the built-in camera, the number of digital photos grow exponentially every year. More than 1.2 trillion photos are taken in 2017, which is 600 billion more than in 2013, and 100 billion more than in 2016
+
+![](https://cdn-images-1.medium.com/max/1600/1*G1U6tLiSSNjxTdv8gFByKg.png)
+
+People around the world are constantly turning to camera phones to photograph what they like like social media. This is a graph of the growing use of photography from 2015 to 2017, where the market share of mobile phone camera more dominates compared to digital cameras and tablets.
+
+![](https://3.bp.blogspot.com/-ca8OPhPL35o/Wr2JhR2DEsI/AAAAAAAABYU/7U3Oa8yn8JozbonzhPR8LkiUVBK8LZv8ACLcBGAs/s400/grafis%2B2015%2Bsd%2B2017.png)
 
 
 
