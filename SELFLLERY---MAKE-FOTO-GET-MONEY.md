@@ -33,7 +33,7 @@ For example, users of Steemit, a decentralized social network, receive rewards i
 
 ## **The Solution to solve the Fotographer problem is to use SELFLLERY.**
 
-**Introducing SELFLLERY.**
+**Introducing [SELFLLERY](https://tge.selfllery.com/).**
 
 SELFLLERY is a multifunctional social platform that allows you to receive rewards in cryptocurrency for social activities related to the publication and distribution of visual content. The product concept and the first version were designed in early 2016. SELFLLERY rewards systems use the ERC20 tokens made with the Ethereum blockchain technology. SELFLLERY allows people to make their visual content really useful.
 
