@@ -58,7 +58,7 @@ SELFLLERY provides an extensive toolset for user content monetization including:
 5. rewards for participating in photo contests
 6. boosted multipliers for getting into the top-ratings and for frequent social activities
 
-**## SELFLLERY Project Description**
+## **SELFLLERY Project Description**
 
 1. YOU Token
 
@@ -103,6 +103,69 @@ With the increasing number of smartphone users in the world, and the increasingl
 People around the world are constantly turning to camera phones to photograph what they like like social media. This is a graph of the growing use of photography from 2015 to 2017, where the market share of mobile phone camera more dominates compared to digital cameras and tablets.
 
 ![](https://3.bp.blogspot.com/-ca8OPhPL35o/Wr2JhR2DEsI/AAAAAAAABYU/7U3Oa8yn8JozbonzhPR8LkiUVBK8LZv8ACLcBGAs/s400/grafis%2B2015%2Bsd%2B2017.png)
+
+For the cost of social media marketing becomes a significant part of the overall marketing spending in the company. The share of social media spending in marketing budgets ranging from 9.8% is expected to grow in the next 12 months to 13% and 5 years ahead to 18.5%.
+
+![](https://3.bp.blogspot.com/-ipOsgCfczrU/Wr3vaBzw50I/AAAAAAAABY0/Zg1VfaoyEs85hDMzHiy6FSlpELqDVdu6gCLcBGAs/s400/biaya%2Bmarketing%2Bsosmed.png)
+
+It should be noted that the popular photo sharing service most liked by people on social media favorites today is Instagram. This application is able to survive against its competitors because it continues to add contemporary features. It is one of the 20 most visited Internet resources in the world and has about 800 million users. Starting August 2, 2017, the number of daily users of this service is 375 million, ie 125 million more than the previous year's figure. The graph below shows a monthly increase in the number of Instagram users (in millions).
+
+![](https://3.bp.blogspot.com/-lkUQyCutaek/Wr3zdOzUueI/AAAAAAAABZM/43JZiY97x-gq_uMnPfVlE0Hi_Kghxwb5wCLcBGAs/s400/instagrtam%2Bstatistik.png)
+
+## **Token Generating Event (TGE)**
+
+Token Generating Event (TGE) is an event for anyone who can be the owner of YOU token. Token is the element code, which is used in the operation of the SELFLLERY platform enabling internal payments between its users.
+
+## **TOKEN DISTRIBUTION**
+
+Buyer = 64%
+
+Rewards = 12%
+
+Reserve Fund = 10%
+
+Project Team Fund = 10%
+
+Advisory Fund = 3%
+
+Bounty Program Fund = 1%
+
+## **TOKEN SALE**
+
+Price Token YOU: 1 YOU = 0.001 ETH
+
+Minimum goal (soft cap): 10 000 ETH
+
+Maximum goal (hard cap): 55 000 ETH
+
+Minimum purchase amount: 0.1 ETH
+
+## **Distribution of TGE Collected Funds (Token Generating Event)**
+Because SELFLLERY is a social platform, most of the funds raised will be spent on attracting new users and developing product features. Spending on ETH tokens collected during TGE (except for the Reserve Fund) will be controlled by a smart contract that will release and transfer funds to the project team in accordance with the completed roadmap milestones. Given the recent industry news, which shows the human factors that hinder the successful implementation of the project, escrow will not be involved.
+
+![](https://1.bp.blogspot.com/-EHipVCVTQ_s/Wr4NwedLNII/AAAAAAAABZo/aqhqkkd9Fd0vAZYu2P-VH8bA8oXGOMkOgCLcBGAs/s400/distri%2Beth.png)
+
+## **ROADMAP SELFLLERY**
+![](https://pbs.twimg.com/media/DVgc0DlW0AAhztv.jpg)
+
+## **TEAM WORK**
+
+![](https://1.bp.blogspot.com/-lV77BeGwJfU/Wr4PRgNqjgI/AAAAAAAABZ0/ctnFg5B_JQ4mC_ugiB8WOCySN9-W1JmxACLcBGAs/s400/team%2B1.jpeg)
+
+![](https://3.bp.blogspot.com/-qK4wrZANzbE/Wr4PS5NSrpI/AAAAAAAABZ4/DF11qbskbAEBAF2LmCuABjbxg4-MykZkgCLcBGAs/s400/penasihat.jpeg)
+
+Untuk informasi lebih lanjut tentang SELFLLERY, silahkan kunjungi kami di link dibawah ini sbb :
+
+[WEBSITE](https://tge.selfllery.com/) - [WHITEPAPER](https://selfllery.com/wp/selfllery_whitepaper_en.pdf)  - [FACEBOOK](https://www.facebook.com/Selfllery) - [TWITTER](https://twitter.com/selfllery) - [TELEGRAM](https://t.me/selfllery_en) - [MEDIUM](https://medium.com/@SELFLLERY) - [ANN THREAD](https://bitcointalk.org/index.php?topic=2759497.new#new)
+
+Written by : baperstrong
+
+Profil BTT : https://bitcointalk.org/index.php?action=profile;u=1839239
+
+My Ether Wallet : 0x205a29aF926D24512f121Ae3b36B2377c9007233
+
+
+
 
 
 
